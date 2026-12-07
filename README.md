@@ -12,8 +12,9 @@
 - Artificial Intelligence
 - Machine Learning & Deep Learning
 - Big Data
-- Backend Development
-- Intelligent Systems
+- Development Logiciel
+- NLP
+- 
 
 ---
 
